@@ -1,0 +1,15 @@
+<!-- Table & Gallery Controls Bar -->
+<div class="glass-panel" style="padding: 16px; margin-bottom: 20px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between;">
+  <div style="display: flex; gap: 10px; align-items: center; flex: 1; min-width: 280px;">
+    <input type="text" id="search-input" placeholder="Search by SKU, Barcode, or Product Name..." onkeyup="loadInventory()" style="margin-top:0;" />
+  </div>
+
+  <div style="display: flex; gap: 10px; align-items: center;">
+    <label style="display: flex; align-items: center; gap: 6px; cursor: pointer; font-size: 0.9rem;">
+      <input type="checkbox" onclick="toggleSelectAll(this)" style="width: 18px; height: 18px; margin: 0;" /> Select All
+    </label>
+    <button onclick="executeBulkDelete()" style="background: #ff4757; border: none; padding: 10px 16px; width: auto; margin: 0; cursor: pointer;">
+      Bulk Delete
+    </button>
+  </div>
+</div>
